@@ -1,0 +1,9 @@
+services:
+  silverbullet-extra-tnas:
+    image: ghcr.io/silverbulletmd/silverbullet:3.0.1
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "35558:3000"
+    volumes:
+      - ./app-data:/data
